@@ -1,0 +1,18 @@
+.scem-admin-wrap .description {
+	max-width: 900px;
+}
+
+.scem-preview {
+	padding: 10px;
+	border: 1px solid #dcdcde;
+	background: #fff;
+	margin-top: 8px;
+}
+
+.scem-editor-badge {
+	font-size: 11px;
+	padding: 4px 6px;
+	margin-bottom: 4px;
+	background: #e5f5ff;
+	border-left: 3px solid #2271b1;
+}
